@@ -1,5 +1,12 @@
 # ChangeLog
 
+## v1.9.1
+
+Bugfix
+
+[Android]
+- 修复客服中心无法选择相册/视频问题
+
 ## v1.9.0
 
 Feature
