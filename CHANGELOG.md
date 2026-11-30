@@ -1,5 +1,10 @@
 # ChangeLog
 
+## v1.9.2
+
+[iOS]
+- 升级 AppsFlyer SDK 至 6.17.9
+
 ## v1.9.1
 
 Bugfix
